@@ -1,0 +1,369 @@
+{
+ "_note": "Manifest kanonik direkonstruksi 2026-12-14 dari baris SPLIT/OK bigup.log+bigup_A/B.log karena bigup_manifest.json v2 kehilangan record alfa (race). md5 = md5 chunk asli saat split.",
+ "generated_utc": "2026-12-14T03:20:24Z",
+ "chunk_bytes": 10000000000,
+ "repo": "aas89ua98hsuiahs9a8/dukcapil-pc-backup",
+ "remote_dir": "dukcapil-pc/big/",
+ "files": {
+  "SAKTI_20012026.zip": {
+   "size": 345174867606,
+   "nparts": 35,
+   "parts": {
+    "SAKTI_20012026.zip.part00000": {
+     "size": 10000000000,
+     "offset": 0,
+     "md5": "1234b9304e97274f3babd84f2963c879",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00001": {
+     "size": 10000000000,
+     "offset": 10000000000,
+     "md5": "39faddc86f661c33e871dadb8df51267",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00002": {
+     "size": 10000000000,
+     "offset": 20000000000,
+     "md5": "fe136b3e8fe3a19784d1d04f12306277",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00003": {
+     "size": 10000000000,
+     "offset": 30000000000,
+     "md5": "362f62aa3839e7a4777d366c74f19389",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00004": {
+     "size": 10000000000,
+     "offset": 40000000000,
+     "md5": "dc5053a54bcaac6f815a1a65dd91b63b",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00005": {
+     "size": 10000000000,
+     "offset": 50000000000,
+     "md5": "22b1ca1317507c5247511bbc5a661ea3",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00006": {
+     "size": 10000000000,
+     "offset": 60000000000,
+     "md5": "ba11d1e88efed43e99071859ce83e47f",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00007": {
+     "size": 10000000000,
+     "offset": 70000000000,
+     "md5": "6605dce58c23bd9e6a4d6542a82608a6",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00008": {
+     "size": 10000000000,
+     "offset": 80000000000,
+     "md5": "9b02cb695a3c6489a461ab09d83a0725",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00009": {
+     "size": 10000000000,
+     "offset": 90000000000,
+     "md5": "e480557b11327bb86ed76f07b820df00",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00010": {
+     "size": 10000000000,
+     "offset": 100000000000,
+     "md5": "b0268fb5feac6424df2c7476ffe44961",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00011": {
+     "size": 10000000000,
+     "offset": 110000000000,
+     "md5": "34958941200a57b112e394a29e0dcacb",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00012": {
+     "size": 10000000000,
+     "offset": 120000000000,
+     "md5": "263dc60f2475819bb1174ecbca2a7189",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00013": {
+     "size": 10000000000,
+     "offset": 130000000000,
+     "md5": "c28324461322de5957992885917b6ea2",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "SAKTI_20012026.zip.part00014": {
+     "size": 10000000000,
+     "offset": 140000000000,
+     "state": "in_flight",
+     "md5": "d16b98650771d2480a3d1d0b6ebaed70",
+     "md5_source": "bigup_A.log 2026-12-14 06:53:42"
+    },
+    "SAKTI_20012026.zip.part00015": {
+     "size": 10000000000,
+     "offset": 150000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00016": {
+     "size": 10000000000,
+     "offset": 160000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00017": {
+     "size": 10000000000,
+     "offset": 170000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00018": {
+     "size": 10000000000,
+     "offset": 180000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00019": {
+     "size": 10000000000,
+     "offset": 190000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00020": {
+     "size": 10000000000,
+     "offset": 200000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00021": {
+     "size": 10000000000,
+     "offset": 210000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00022": {
+     "size": 10000000000,
+     "offset": 220000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00023": {
+     "size": 10000000000,
+     "offset": 230000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00024": {
+     "size": 10000000000,
+     "offset": 240000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00025": {
+     "size": 10000000000,
+     "offset": 250000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00026": {
+     "size": 10000000000,
+     "offset": 260000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00027": {
+     "size": 10000000000,
+     "offset": 270000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00028": {
+     "size": 10000000000,
+     "offset": 280000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00029": {
+     "size": 10000000000,
+     "offset": 290000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00030": {
+     "size": 10000000000,
+     "offset": 300000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00031": {
+     "size": 10000000000,
+     "offset": 310000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00032": {
+     "size": 10000000000,
+     "offset": 320000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00033": {
+     "size": 10000000000,
+     "offset": 330000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "SAKTI_20012026.zip.part00034": {
+     "size": 5174867606,
+     "offset": 340000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    }
+   },
+   "uploaded_parts": 14,
+   "uploaded_bytes": 140000000000,
+   "remaining_parts": 21,
+   "remaining_bytes": 205174867606
+  },
+  "alfa.zip": {
+   "size": 53700500712,
+   "nparts": 6,
+   "parts": {
+    "alfa.zip.part00000": {
+     "size": 10000000000,
+     "offset": 0,
+     "md5": "e1046ec5a47ea413c7762ffa4419a4ef",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "alfa.zip.part00001": {
+     "size": 10000000000,
+     "offset": 10000000000,
+     "md5": "6370853161ad831ebbed4cded5cd764f",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "alfa.zip.part00002": {
+     "size": 10000000000,
+     "offset": 20000000000,
+     "md5": "831352abac29233f7b66658f17b7b58c",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "alfa.zip.part00003": {
+     "size": 10000000000,
+     "offset": 30000000000,
+     "md5": "247314510d657add5f2b590f26fa3a2e",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "alfa.zip.part00004": {
+     "size": 10000000000,
+     "offset": 40000000000,
+     "md5": "38e620eac26f44ff73674c9ac7f7d713",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    },
+    "alfa.zip.part00005": {
+     "size": 3700500712,
+     "offset": 50000000000,
+     "md5": "8dcbe395855d3b49dbbffe4fc2941b5d",
+     "state": "uploaded",
+     "md5_source": "SPLIT line"
+    }
+   },
+   "uploaded_parts": 6,
+   "uploaded_bytes": 53700500712,
+   "remaining_parts": 0,
+   "remaining_bytes": 0
+  },
+  "test.7z": {
+   "size": 22571668589,
+   "nparts": 3,
+   "parts": {
+    "test.7z.part00000": {
+     "size": 10000000000,
+     "offset": 0,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "test.7z.part00001": {
+     "size": 10000000000,
+     "offset": 10000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    },
+    "test.7z.part00002": {
+     "size": 2571668589,
+     "offset": 20000000000,
+     "state": "pending",
+     "md5": null,
+     "md5_source": null
+    }
+   },
+   "uploaded_parts": 0,
+   "uploaded_bytes": 0,
+   "remaining_parts": 3,
+   "remaining_bytes": 22571668589
+  }
+ },
+ "verified_downloads": {
+  "dukcapil-pc/big/SAKTI_20012026.zip.part00013": {
+   "size": 10000000000,
+   "md5": "c28324461322de5957992885917b6ea2",
+   "sha256": "9d8aa5d37bf7cdcbfbedb69c7c4dddd17f1e9e6f39a19dfcd609b9492880b6cc"
+  },
+  "dukcapil-pc/big/alfa.zip.part00005": {
+   "size": 3700500712,
+   "md5": "8dcbe395855d3b49dbbffe4fc2941b5d",
+   "sha256": "8b9ffe9c128a0803f243ca56120cc527895903399fb6f7438c867483405c254b"
+  }
+ },
+ "version": 2,
+ "provenance": {
+  "md5_source": "baris 'SPLIT <part> <bytes> bytes md5=<md5> -> upload' di C:\\Windows\\Temp\\hfup\\bigup.log (v1, part00000-00003) dan bigup_A.log / bigup_B.log",
+  "md5_parts": 21,
+  "md5_null_parts": 23,
+  "md5_null_reason": "part belum pernah di-SPLIT; test.7z 0/3 belum disentuh (belum ada baris SPLIT sama sekali). md5 akan terisi saat SPLIT dan dicatat di bigup_A.log.",
+  "sha256_source": "HuggingFace LFS pointer (api.get_paths_info) untuk part yang sudah di-upload + hasil unduh ulang untuk 2 part sampel",
+  "reassembled_from": "bigup.log + bigup_A.log + bigup_B.log karena bigup_manifest.json (v2 shared) kehilangan 6 record alfa",
+  "verified_by": "roundtrip hf_hub_download == JSON lokal (byte-identik)"
+ }
+}
